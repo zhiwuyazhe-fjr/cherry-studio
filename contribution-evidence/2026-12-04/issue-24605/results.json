@@ -1,0 +1,209 @@
+{
+  "repository": "CherryHQ/cherry-studio",
+  "mainRevision": "2109a4780d0936a2ac86dc7cfa1acf4d8d6961cb",
+  "testedRevision": "817025611a6940528561393b294316bac86fcead",
+  "environment": "Windows 11 x64, development 2.2.6, Electron 45.2.2",
+  "entryPoint": "Knowledge Base > Recall Test",
+  "corpus": {
+    "files": 242,
+    "chunks": 82296,
+    "chunkStrategy": "delimiter",
+    "separator": "\\n\\n",
+    "size": 87,
+    "overlap": 0,
+    "topK": 5
+  },
+  "observations": {
+    "bm25": {
+      "indexedFiles": 242,
+      "indexedChunks": 82296,
+      "chunksWithVector": 0,
+      "rawFTS5Match": {
+        "芍": 0,
+        "白芍": 0,
+        "白芍药": 1,
+        "桂枝汤": 2573,
+        "雪豹试词": 0
+      },
+      "literalTextCounts": {
+        "芍": 3,
+        "白芍": 3,
+        "白芍药": 1,
+        "桂枝汤": 2573,
+        "桂枝汤 白芍": 1,
+        "雪豹试词": 0
+      },
+      "recallTest": {
+        "芍": {
+          "count": 3,
+          "ids": [
+            1,
+            41147,
+            82295
+          ],
+          "lexical": [
+            1,
+            41147,
+            82295
+          ]
+        },
+        "白芍": {
+          "count": 3,
+          "ids": [
+            1,
+            41147,
+            82295
+          ],
+          "lexical": [
+            1,
+            41147,
+            82295
+          ]
+        },
+        "白芍药": {
+          "count": 1,
+          "ids": [
+            1
+          ],
+          "lexical": [
+            1
+          ]
+        },
+        "桂枝汤": {
+          "count": 5,
+          "ids": [
+            0,
+            32,
+            64,
+            96,
+            128
+          ],
+          "lexical": [
+            0,
+            32,
+            64,
+            96,
+            128
+          ]
+        },
+        "桂枝汤 白芍": {
+          "count": 1,
+          "ids": [
+            82295
+          ],
+          "lexical": [
+            82295
+          ]
+        },
+        "雪豹试词": {
+          "count": 0,
+          "ids": [],
+          "lexical": []
+        }
+      }
+    },
+    "hybrid": {
+      "indexedFiles": 242,
+      "indexedChunks": 82296,
+      "chunksWithVector": 82296,
+      "rawFTS5Match": {
+        "芍": 0,
+        "白芍": 0,
+        "白芍药": 1,
+        "桂枝汤": 2573,
+        "雪豹试词": 0
+      },
+      "literalTextCounts": {
+        "芍": 3,
+        "白芍": 3,
+        "白芍药": 1,
+        "桂枝汤": 2573,
+        "桂枝汤 白芍": 1,
+        "雪豹试词": 0
+      },
+      "recallTest": {
+        "芍": {
+          "count": 5,
+          "ids": [
+            1,
+            7,
+            8,
+            41147,
+            9
+          ],
+          "lexical": [
+            1,
+            41147
+          ]
+        },
+        "白芍": {
+          "count": 5,
+          "ids": [
+            1,
+            7,
+            8,
+            41147,
+            9
+          ],
+          "lexical": [
+            1,
+            41147
+          ]
+        },
+        "白芍药": {
+          "count": 5,
+          "ids": [
+            1,
+            7,
+            8,
+            9,
+            10
+          ],
+          "lexical": [
+            1
+          ]
+        },
+        "桂枝汤": {
+          "count": 5,
+          "ids": [
+            0,
+            32,
+            64,
+            96,
+            7
+          ],
+          "lexical": [
+            0,
+            32,
+            64,
+            96
+          ]
+        },
+        "桂枝汤 白芍": {
+          "count": 5,
+          "ids": [
+            7,
+            82295,
+            8,
+            9,
+            10
+          ],
+          "lexical": [
+            82295
+          ]
+        },
+        "雪豹试词": {
+          "count": 5,
+          "ids": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "lexical": []
+        }
+      }
+    }
+  }
+}
